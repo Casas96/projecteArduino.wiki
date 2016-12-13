@@ -123,6 +123,40 @@ We read the pin 7 (sound sensor) as a digital: so it will detect or SOUND or NO-
         digitalWrite(13, HIGH);
         delay(500);
     }else{
-        digitalWrite(13, LOW);
-  
+        digitalWrite(13, LOW); 
     }
+
+### 5.TEST permanent ROTATING SERVO
+
+We declare the variables and state the function: SERVO
+Also create the variables that will determine the position and velocity/increment of the servo.
+
+    #include <Servo.h>
+    Servo myservo;
+    int increment = 1;
+    int pos = 90;
+
+Attach the servo at pin 3 with position pos (int declared with value 90):
+
+    void setup() {
+      myservo.attach(3);
+      myservo.write(pos);
+    }
+
+Every second, the servo will write the value POS. 
+Value POS is now determined as a value which will go adding the variable INCREMENT (assigned value1). Therefore, every time the SERVO reads POS, it will be one number more.
+If the SERVO overpasses the value 170, as it’s a 180ºC servo, and it cannot go further, we change the sign of INCREMENT making the servo go back to the value 10. If it goes under 10, it changes the sign again.
+
+    void loop() {
+      if (millis() % 100 == 0) {
+        myservo.write(pos);
+        pos = pos + increment;
+        if (pos > 170) {
+          increment = -increment;
+        }
+        if (pos < 10) {
+          increment = -increment;
+        }
+      }
+    }
+
