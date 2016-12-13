@@ -1,4 +1,4 @@
-# PRESENTATION
+## PRESENTATION
 
 ![](https://scontent-mad1-1.xx.fbcdn.net/v/t35.0-12/15502758_10211654365577373_1693946627_o.png?oh=75dbed3f0906faee272a542bd3ddad55&oe=58526A63)
 
@@ -6,3 +6,5 @@ Many times we find that we are boring in the sofa or studying in the room when w
 
 
 At this time they enter in a conflict because they don't know how to distribute the food, which could end up with punches and kicking if not for the solution presented below: SNACK, an interactive catapult with which to compete for food in a fun way.
+
+
