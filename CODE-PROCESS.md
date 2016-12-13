@@ -2,9 +2,9 @@
 
 We declare the variables and state the function: SERVO
 
-   #include <Servo.h>
-   Servo myservo;
-   int pos = 0;    // variable to store the servo position
+    #include <Servo.h>
+    Servo myservo;
+    int pos = 0;    // variable to store the servo position
 
 We declare attach the SERVO at pin 9 and state the pin 12 as an INPUT_PULLUP (button):
 
