@@ -27,6 +27,8 @@ The button state is analyzed by digitalRead(12). When is pressed (r==0), the ser
       }                    
     }
 
+
+
 ### 2. TEST SERVO-POTENTIOMETER
 
 We declare the variables and state the function: SERVO
@@ -50,4 +52,55 @@ We read the pot values as “r” and map it to normal values for the servo (nor
       int a = map(r, 0, 1023, 10, 170);
       Serial.println(a);
       myservo3.write(a);
+    }
+
+
+### 3. TEST catapult code - BUTTON
+
+**Referees to the first [Flow diagram](https://github.com/Casas96/projecteArduino/wiki/FLOW-DIAGRAMS): 
+
+We declare the variables and state the functions SERVO
+
+    myServo1 = Servo 
+
+Also creat the variable boto (button) with value 0
+
+    #include <Servo.h>
+    Servo myservo1;
+    Servo myservo2;
+    int boto = 0;
+
+Attach SPRING SERVO at position 9 and TRIGGER SERVO at 6. 
+Declare button pin = 12
+
+    void setup() {
+      Serial.begin(9600);
+      myservo1.attach(9);  // attaches the servo on pin 9 to the servo object
+      myservo2.attach(6);
+      pinMode (12, INPUT_PULLUP);
+      myservo1.write(2);
+      myservo2.write(10);
+    }
+
+_Button’s first click_: the spring loads and waits for a second click. 
+_Button’s second click_: The trigger opens and catapult shoots. 
+
+    void loop() {
+      int b1 = digitalRead(12);
+      Serial.println(b1);
+      if (b1 == 0 && boto == 0) {
+        myservo1.write(120);
+        b1 = 1;
+        boto = 1;
+        delay(500);
+      }
+
+      if (b1 == 0 && boto == 1) {
+        myservo2.write(90);
+        boto = 0;
+        delay(2000);
+        myservo1.write(2);             
+        delay(2000);
+        myservo2.write(10);          
+      }
     }
