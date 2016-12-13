@@ -18,7 +18,7 @@ The button state is analyzed by digitalRead(12). When is pressed (r==0), the ser
 
     void loop() {
     int r = digitalRead(12);        
-  Serial.println(r);                             
+    Serial.println(r);                             
   myservo.write(5);            
   if (r == 0) {                   
     myservo.write(175);           
