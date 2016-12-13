@@ -9,11 +9,15 @@ At this time they enter in a conflict because they don't know how to distribute 
 
 ### Introduction
 
+We can find all the ideas and skecthes before the chosen: 
+
 [Project Proposals](https://github.com/Casas96/projecteArduino/wiki/Project-Proposals)
 
 [Final decision](https://github.com/Casas96/projecteArduino/wiki/IDEA-SELECTION)
 
 ### About catapult...
+
+We can find all the functional code and hardware parts:
 
 [Hardware and components](https://github.com/Casas96/projecteArduino/wiki/HARDWARE)
 
