@@ -17,5 +17,5 @@ At this time they enter in a conflict because they don't know how to distribute 
 
 [Hardware and components](https://github.com/Casas96/projecteArduino/wiki/HARDWARE)
 
-[Flow diagram evolution]
+[Flow diagram evolution](https://github.com/Casas96/projecteArduino/wiki/FLOW-DIAGRAMS)
 
