@@ -13,5 +13,7 @@ At this time they enter in a conflict because they don't know how to distribute 
 
 [Final decision](https://github.com/Casas96/projecteArduino/wiki/IDEA-SELECTION)
 
+### About catapult
 
+[Hardware and description]
 
