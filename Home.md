@@ -15,5 +15,7 @@ At this time they enter in a conflict because they don't know how to distribute 
 
 ### About catapult
 
-[Hardware and description](https://github.com/Casas96/projecteArduino/wiki/HARDWARE)
+[Hardware and components](https://github.com/Casas96/projecteArduino/wiki/HARDWARE)
+
+[Flow diagram evolution]
 
