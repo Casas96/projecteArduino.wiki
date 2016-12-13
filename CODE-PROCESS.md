@@ -57,7 +57,7 @@ We read the pot values as “r” and map it to normal values for the servo (nor
 
 ### 3. TEST catapult code - BUTTON
 
-**Referees to the first [Flow diagram](https://github.com/Casas96/projecteArduino/wiki/FLOW-DIAGRAMS):** 
+**Referees to the first idea of [Flow diagram](https://github.com/Casas96/projecteArduino/wiki/FLOW-DIAGRAMS):** 
 
 We declare the variables and state the functions SERVO
 
@@ -103,4 +103,26 @@ _Button’s second click_: The trigger opens and catapult shoots.
         delay(2000);
         myservo2.write(10);          
       }
+    }
+
+### 4. TEST LED - sound SENSOR
+
+We declare the pin 13 as an output (led)
+
+    void setup() {
+    Serial.begin(9600);
+    pinMode(13, OUTPUT);
+    }
+
+We read the pin 7 (sound sensor) as a digital: so it will detect or SOUND or NO-SOUND. If sound is detected LED turns on.
+ 
+    void loop() {
+      int a = digitalRead(7);
+      Serial.println(a);
+      if(a==0){
+        digitalWrite(13, HIGH);
+        delay(500);
+    }else{
+        digitalWrite(13, LOW);
+  
     }
