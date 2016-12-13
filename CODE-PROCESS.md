@@ -57,7 +57,7 @@ We read the pot values as “r” and map it to normal values for the servo (nor
 
 ### 3. TEST catapult code - BUTTON
 
-**Referees to the first [Flow diagram](https://github.com/Casas96/projecteArduino/wiki/FLOW-DIAGRAMS): 
+**Referees to the first [Flow diagram](https://github.com/Casas96/projecteArduino/wiki/FLOW-DIAGRAMS):** 
 
 We declare the variables and state the functions SERVO
 
