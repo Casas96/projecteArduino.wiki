@@ -1,4 +1,4 @@
-### Project Proposals
+### PROJECT PROPOSALS
 
 **MAIN IDEAS**
 
