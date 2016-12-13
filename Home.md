@@ -13,7 +13,7 @@ At this time they enter in a conflict because they don't know how to distribute 
 
 [Final decision](https://github.com/Casas96/projecteArduino/wiki/IDEA-SELECTION)
 
-### About catapult
+### About catapult...
 
 [Hardware and components](https://github.com/Casas96/projecteArduino/wiki/HARDWARE)
 
@@ -22,3 +22,7 @@ At this time they enter in a conflict because they don't know how to distribute 
 [Code process and tests](https://github.com/Casas96/projecteArduino/wiki/CODE-PROCESS)
 
 [Final code](https://github.com/Casas96/projecteArduino/wiki/FINAL-CODE)
+
+### ...and prototype
+
+[Components]
