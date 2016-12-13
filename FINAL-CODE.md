@@ -75,3 +75,7 @@ If SPRING SERVO is higher than 95 and DISPNSER SERVO is 53, it will means that t
            delay(1000);
 
          }
+
+### FRITZING DIAGRAM
+
+![](https://scontent-mad1-1.xx.fbcdn.net/v/t35.0-12/15536760_10211655121516271_1717275274_o.png?oh=763652fa4f55b601531d5fa3d2b6966f&oe=585230A0)
