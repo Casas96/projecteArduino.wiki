@@ -25,14 +25,14 @@ Attach SERVOS and write initial positions.
       myservo4.write(pos);
     }
     
-_Read PIN 7 (sound sensor) and read positions servos MYSERVO1 and MYSERVO3:_
+Read PIN 7 (sound sensor) and read positions servos MYSERVO1 and MYSERVO3:
 
     void loop() {
       int a = digitalRead(7);
       int b = myservo1.read();
       int c = myservo3.read();
 
-_Every 100ms the position of MYSERVO.4 will grow one number It wil go turning from 170 to 0 and viceversa._
+Every 100ms the position of MYSERVO.4 will grow one number It wil go turning from 170 to 0 and viceversa.
 
       if (millis() % 100 == 0) {
         myservo4.write(pos);
