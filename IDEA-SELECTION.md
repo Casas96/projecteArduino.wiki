@@ -1,4 +1,4 @@
-## FINAL DECISION
+### FINAL DECISION
 
 Our idea is to create an interactive catapult that throws small snacks. This product is aimed for children. It is a fully functional redesign of a medieval catapult. It allows children to take a break and eat in a interactive and fun way, while they learn the basic operation of the parabolic shots and catapults.
 
