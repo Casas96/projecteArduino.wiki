@@ -17,11 +17,12 @@ We declare attach the SERVO at pin 9 and state the pin 12 as an INPUT_PULLUP (bu
 The button state is analyzed by digitalRead(12). When is pressed (r==0), the servo will go from the position 5 to 175:
 
     void loop() {
-    int r = digitalRead(12);        
-    Serial.println(r);                             
-  myservo.write(5);            
-  if (r == 0) {                   
-    myservo.write(175);           
-    delay(3000);            
-  }                    
-}
+       int r = digitalRead(12);        
+       Serial.println(r);                             
+       myservo.write(5); 
+           
+      if (r == 0) {                   
+          myservo.write(175);           
+          delay(3000);            
+      }                    
+    }
