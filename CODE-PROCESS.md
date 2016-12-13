@@ -30,6 +30,7 @@ The button state is analyzed by digitalRead(12). When is pressed (r==0), the ser
 
 
 ### 2. TEST SERVO-POTENTIOMETER
+[Code](https://github.com/Casas96/projecteArduino/blob/master/Test_servo_potenciometre.ino)
 
 We declare the variables and state the function: SERVO
 
