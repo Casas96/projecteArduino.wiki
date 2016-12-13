@@ -127,6 +127,7 @@ We read the pin 7 (sound sensor) as a digital: so it will detect or SOUND or NO-
     }
 
 ### 5.TEST permanent ROTATING SERVO
+[Code](https://github.com/Casas96/projecteArduino/blob/master/Test_permanent_rotating_servo.ino)
 
 We declare the variables and state the function: SERVO
 Also create the variables that will determine the position and velocity/increment of the servo.
