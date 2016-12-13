@@ -7,4 +7,9 @@ Many times we find that we are boring in the sofa or studying in the room when w
 
 At this time they enter in a conflict because they don't know how to distribute the food, which could end up with punches and kicking if not for the solution presented below: SNACK, an interactive catapult with which to compete for food in a fun way.
 
+### Introduction
+
+[Project Proposals and sketches](https://github.com/Casas96/projecteArduino/wiki/Project-Proposals)
+
+
 
