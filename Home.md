@@ -9,7 +9,7 @@ At this time they enter in a conflict because they don't know how to distribute 
 
 ### Introduction
 
-[Project Proposals and sketches](https://github.com/Casas96/projecteArduino/wiki/Project-Proposals)
+[Project Proposals](https://github.com/Casas96/projecteArduino/wiki/Project-Proposals)
 
 [Final decision](https://github.com/Casas96/projecteArduino/wiki/IDEA-SELECTION)
 
