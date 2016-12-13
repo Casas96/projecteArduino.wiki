@@ -8,10 +8,10 @@ We declare the variables and state the function: SERVO
 
 We declare attach the SERVO at pin 9 and state the pin 12 as an INPUT_PULLUP (button):
 
-void setup() {
-  myservo.attach(9);  // attaches the servo on pin 9 to the servo object
-  pinMode (12, INPUT_PULLUP);
-  Serial.begin(9600);
+    void setup() {
+      myservo.attach(9);  // attaches the servo on pin 9 to the servo object
+      pinMode (12, INPUT_PULLUP);
+      Serial.begin(9600);
 }
 
 The button state is analyzed by digitalRead(12). When is pressed (r==0), the servo will go from the position 5 to 175:
