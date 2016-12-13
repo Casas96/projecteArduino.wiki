@@ -16,7 +16,7 @@ void setup() {
 
 The button state is analyzed by digitalRead(12). When is pressed (r==0), the servo will go from the position 5 to 175:
 
-void loop() {
+    void loop() {
     int r = digitalRead(12);        
   Serial.println(r);                             
   myservo.write(5);            
