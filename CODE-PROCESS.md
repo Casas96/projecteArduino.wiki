@@ -1,4 +1,4 @@
-### TEST BUTTON-SERVO
+### 1. TEST BUTTON-SERVO
 
 We declare the variables and state the function: SERVO
 
@@ -25,4 +25,29 @@ The button state is analyzed by digitalRead(12). When is pressed (r==0), the ser
           myservo.write(175);           
           delay(3000);            
       }                    
+    }
+
+### 2. TEST SERVO-POTENTIOMETER
+
+We declare the variables and state the function: SERVO
+
+    #include <Servo.h>
+    Servo myservo3;
+
+We declare attach the SERVO at pin 10 with position 70 and declare pin A1 as an INPUT element (pot.)
+
+    void setup() {
+      Serial.begin(9600);
+      myservo3.attach(10);
+      pinMode(A1, INPUT);
+      myservo3.write(70);
+    }
+
+We read the pot values as “r” and map it to normal values for the servo (normal values are 10-170). We give to the servo the values we receive from the pot:
+
+    void loop() {
+      int r = analogRead(A1);
+      int a = map(r, 0, 1023, 10, 170);
+      Serial.println(a);
+      myservo3.write(a);
     }
