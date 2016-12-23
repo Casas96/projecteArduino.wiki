@@ -1,4 +1,6 @@
-**About future...**
+**About problems...**
+
+**...andfuture**
 
 Due to the catapult is not completely finished, there are some improvements that should be done. 
 First of all, not just the “du-Pont” cables should be hidden, but also the correct welding should be done all around the catapult, so that no free cables could be seen or bother the catapult’s functioning.  Along with this, the Arduino should be strategically placed, and all connected to the welding plate, from where all the components would come out. 
