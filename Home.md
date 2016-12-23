@@ -33,7 +33,7 @@ We can find all the functional code and hardware parts
 
 [Photos](https://github.com/Casas96/projecteArduino/wiki/PHOTOS)
 
-[VideoS](https://github.com/Casas96/projecteArduino/wiki/VIDEOS)
+[Videos](https://github.com/Casas96/projecteArduino/wiki/VIDEOS)
 
 ### .........
 
